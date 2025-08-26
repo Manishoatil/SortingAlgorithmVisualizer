@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorting Visualizer</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container mt-5">
+        <h1 class="text-center">Sorting Visualizer</h1>
+
+        <div class="controls text-center mb-4">
+            <label for="arraySize">Array Size: </label>
+            <input type="range" id="arraySize" min="10" max="100" value="50">
+            <span id="sizeValue">50</span>
+
+            <label for="speed">Sorting Speed (ms): </label>
+            <input type="range" id="speed" min="10" max="500" value="100">
+            <span id="speedValue">100</span>
+
+            <button id="generateArray" class="btn btn-primary ml-3">Generate Array</button>
+        </div>
+
+        <div class="text-center mb-4">
+            <button id="bubbleSort" class="btn btn-warning">Bubble Sort</button>
+            <button id="insertionSort" class="btn btn-info">Insertion Sort</button>
+            <button id="selectionSort" class="btn btn-success">Selection Sort</button>
+            
+        </div>
+
+        <div id="array-container" class="array-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
